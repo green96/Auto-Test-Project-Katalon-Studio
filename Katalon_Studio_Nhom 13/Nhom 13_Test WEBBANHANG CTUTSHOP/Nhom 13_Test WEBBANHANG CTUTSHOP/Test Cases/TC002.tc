@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Truy cập bằng URL không đúng</description>
+   <name>TC002</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>363b4b99-6dd8-4852-bcd6-cfc06a60962e</testCaseGuid>
+</TestCaseEntity>

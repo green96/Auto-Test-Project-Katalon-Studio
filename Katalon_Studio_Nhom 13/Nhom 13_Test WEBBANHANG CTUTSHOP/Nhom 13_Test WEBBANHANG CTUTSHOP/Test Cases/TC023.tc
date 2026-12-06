@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Đổi mật khẩu với thông tin hợp lệ</description>
+   <name>TC023</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0cf2f848-c54c-43c9-b0b2-695fd20a58ee</testCaseGuid>
+</TestCaseEntity>

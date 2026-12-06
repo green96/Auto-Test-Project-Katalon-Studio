@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Kiểm tra tìm kiếm theo tên sản phẩm hợp lệ</description>
+   <name>TC003</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f064a51a-a593-4977-a151-50cd3b4e0988</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>087cb8be-7ae9-40c1-a499-8e4780c8ed03</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0541cbbc-cf72-4706-8a1f-ac656fdf70fc</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>087cb8be-7ae9-40c1-a499-8e4780c8ed03</id>
+      <masked>false</masked>
+      <name>SearchText</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>0541cbbc-cf72-4706-8a1f-ac656fdf70fc</id>
+      <masked>false</masked>
+      <name>ExpectedSearchResults</name>
+   </variable>
+</TestCaseEntity>

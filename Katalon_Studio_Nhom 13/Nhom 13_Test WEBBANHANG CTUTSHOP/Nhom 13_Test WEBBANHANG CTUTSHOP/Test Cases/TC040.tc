@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Xóa người dùng và xác nhận</description>
+   <name>TC040</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ebae8931-7c8b-4587-8be2-a33d180d391d</testCaseGuid>
+</TestCaseEntity>

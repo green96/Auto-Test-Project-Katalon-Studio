@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Categogys</name>
+   <tag></tag>
+   <elementGuidId>0d37a1e3-b721-4ca1-aa03-dbc352eac29e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@scope = 'row']//*[@href = '/admin/app/categogy/']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[scope=&quot;row&quot;] [href=&quot;\/admin\/app\/categogy\/&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>75ba94ee-6805-4f9d-927e-e16f67c71bcd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/admin/app/categogy/</value>
+      <webElementGuid>f4b30445-d870-4d16-9c29-90c27f2542c5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Categogys</value>
+      <webElementGuid>39032af0-da6f-4cf9-8b83-72318a58673c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-1017a562cb68831013c55800e9a4f11f</value>
+      <webElementGuid>d47f8e9e-f45e-4495-a893-7a4ff2a70757</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@scope = 'row']//*[@href = '/admin/app/categogy/']</value>
+      <webElementGuid>1d008b99-579d-45cf-8840-5130e368fad3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@scope = 'row']//*[@href = '/admin/app/categogy/']</value>
+      <webElementGuid>96a0ac8e-7b1c-4bd2-9f05-f776804e5f44</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/admin/app/categogy/' and (text() = 'Categogys' or . = 'Categogys')]</value>
+      <webElementGuid>7b7b114b-da7f-46de-97b3-06190aaa96cc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

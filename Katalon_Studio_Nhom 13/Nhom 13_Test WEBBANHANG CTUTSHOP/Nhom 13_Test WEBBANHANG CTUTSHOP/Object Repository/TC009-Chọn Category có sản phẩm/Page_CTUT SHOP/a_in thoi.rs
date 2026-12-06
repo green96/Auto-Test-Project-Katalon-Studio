@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_in thoi</name>
+   <tag></tag>
+   <elementGuidId>6d1314d9-1409-4b26-a708-d2465d2eba79</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\/category\/\?category\=Dien-thoai&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '/category/?category=Dien-thoai']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>a75b92b2-dd5d-4586-bb65-d055a1493d45</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dropdown-item</value>
+      <webElementGuid>ab747bb0-0c6c-48fe-96d3-dd069d7b8468</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/category/?category=Dien-thoai</value>
+      <webElementGuid>238408bd-7382-483b-8632-f8c805308e28</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Điện thoại</value>
+      <webElementGuid>8d19b002-17eb-4e66-9d02-b3ec21ba1e30</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7edaccc9e5d4c982703b1e54cfbf3bb4</value>
+      <webElementGuid>eee96d16-9769-4e97-91da-b4aac0a80502</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '/category/?category=Dien-thoai']</value>
+      <webElementGuid>dfbbafe0-9029-4f87-b3e1-ffce7ecea50e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '/category/?category=Dien-thoai']</value>
+      <webElementGuid>75f34b96-6522-4b80-b693-f1b85d4c9e8f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/category/?category=Dien-thoai' and (text() = 'Điện thoại' or . = 'Điện thoại')]</value>
+      <webElementGuid>494d76b3-bc96-4055-8a5b-616b721f8d67</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

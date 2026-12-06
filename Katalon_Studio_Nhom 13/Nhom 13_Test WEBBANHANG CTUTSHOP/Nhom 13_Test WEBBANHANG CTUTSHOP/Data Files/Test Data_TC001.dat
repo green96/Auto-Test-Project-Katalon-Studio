@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>Test Data_TC001</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>cce9ff47-03c0-44ee-a39e-019bda68cdb5</dataFileGUID>
+   <dataSourceUrl>D:\File Hoc Tap\Kiểm thử phần mềm_Thầy Nguyễn Bá Duy\Giua Ky\Bai tap nhom\Bai tap nhom\Katalon_TestData\Test Data_TC001.xlsx</dataSourceUrl>
+   <driver>ExcelFile</driver>
+   <isInternalPath>true</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName>Sheet1</sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

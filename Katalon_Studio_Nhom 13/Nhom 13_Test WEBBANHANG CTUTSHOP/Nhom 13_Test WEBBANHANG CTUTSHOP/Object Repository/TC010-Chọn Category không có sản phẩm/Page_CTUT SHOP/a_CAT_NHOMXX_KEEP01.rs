@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_CAT_NHOMXX_KEEP01</name>
+   <tag></tag>
+   <elementGuidId>f7088444-2448-4458-9285-eca2ad69035a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>li:nth-child(6) .dropdown-item</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[(name() = 'li') and (position() = 6)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-item ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>80a745d3-fc5b-4edb-9d3a-db2c8c16578a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dropdown-item</value>
+      <webElementGuid>f0565732-a305-4d17-b850-643837636e27</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/category/?category=KEEP01</value>
+      <webElementGuid>14b36a0c-9108-465d-90c6-bf38a3da4e72</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>CAT_NHOMXX_KEEP01</value>
+      <webElementGuid>1dc6e255-3868-43e0-9fa0-9c12df979e8a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-8a894baaae05085f4c53f4a31aea9a2c</value>
+      <webElementGuid>6ff06197-bca1-43f2-8ff7-90ee8d22d45f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[(name() = 'li') and (position() = 6)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-item ')]</value>
+      <webElementGuid>01f5b75f-2cf2-4974-a069-44426091565d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[(name() = 'li') and (position() = 6)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-item ')]</value>
+      <webElementGuid>96587883-0e3a-480b-8c91-eb845a6400e6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/category/?category=KEEP01' and (text() = 'CAT_NHOMXX_KEEP01' or . = 'CAT_NHOMXX_KEEP01')]</value>
+      <webElementGuid>36bfdf3d-613d-47ea-afe1-eacc3dcf8abe</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

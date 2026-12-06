@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tìm kiếm sản phẩm và mở chi tiết từ kết quả tìm kiếm</description>
+   <name>TC059</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b776fb14-713d-461f-af75-9a5e807c13ab</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>033efd16-d9e2-44ec-bfa6-be1711df69ca</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>92f8101b-d9e0-48a0-8c72-ed7472fa55b2</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>033efd16-d9e2-44ec-bfa6-be1711df69ca</id>
+      <masked>false</masked>
+      <name>SearchText</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>92f8101b-d9e0-48a0-8c72-ed7472fa55b2</id>
+      <masked>false</masked>
+      <name>ExpectedSearchResults</name>
+   </variable>
+</TestCaseEntity>

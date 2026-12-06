@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>strong_Samsung Galaxy Tab S8 Ultra_1</name>
+   <tag></tag>
+   <elementGuidId>7328cd3b-ab18-47c4-aaa4-977e8b6ac1d2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//h6//strong</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>h6 strong</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>strong</value>
+      <webElementGuid>7c19f574-fbae-4c00-b7fd-8e582d75b044</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Samsung Galaxy Tab S8 Ultra</value>
+      <webElementGuid>fc38d57e-bca6-4bb3-acaa-d073ce17970e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-47e76e44ef8c7362f6983c0eafbdf5ca</value>
+      <webElementGuid>f8ec3055-2d01-4020-a791-61609a478b47</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//h6//strong</value>
+      <webElementGuid>8d97a8ac-6a07-4ae1-a838-16e1668bb43c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//h6//strong</value>
+      <webElementGuid>180785a9-8031-43c2-b46a-ec7f8430c2dc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//strong[(text() = 'Samsung Galaxy Tab S8 Ultra' or . = 'Samsung Galaxy Tab S8 Ultra')]</value>
+      <webElementGuid>ebf8b173-a51f-4987-ac1c-8eb3d25c1832</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

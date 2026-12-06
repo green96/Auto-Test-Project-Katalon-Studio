@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Đăng nhập với mật khẩu sai</description>
+   <name>TC013</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4a552fb4-e4d9-4897-b9d7-0a5d9cdca3c5</testCaseGuid>
+</TestCaseEntity>

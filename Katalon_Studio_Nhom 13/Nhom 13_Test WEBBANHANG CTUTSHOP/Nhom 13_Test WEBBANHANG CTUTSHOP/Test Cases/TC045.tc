@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Nhập giá sản phẩm âm</description>
+   <name>TC045</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1a94b1fc-f140-40d8-9548-46e46fa6469e</testCaseGuid>
+</TestCaseEntity>

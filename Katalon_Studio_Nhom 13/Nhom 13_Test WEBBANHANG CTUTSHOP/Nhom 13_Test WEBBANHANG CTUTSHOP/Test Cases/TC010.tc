@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Chọn Category không có sản phẩm</description>
+   <name>TC010</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d0275adf-3f50-4ac6-b3e2-692d9e0151fb</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a5030be4-e078-4ae9-964c-b08db9e0d112</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>a5030be4-e078-4ae9-964c-b08db9e0d112</id>
+      <masked>false</masked>
+      <name>ExpectedDefaultResult</name>
+   </variable>
+</TestCaseEntity>

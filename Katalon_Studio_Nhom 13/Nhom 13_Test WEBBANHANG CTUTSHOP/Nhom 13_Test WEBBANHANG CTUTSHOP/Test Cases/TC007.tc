@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Mở chi tiết từ nhiều sản phẩm khác nhau</description>
+   <name>TC007</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e45e2f92-db09-4d72-a233-4e7c0fbc0708</testCaseGuid>
+</TestCaseEntity>

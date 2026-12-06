@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Users</name>
+   <tag></tag>
+   <elementGuidId>5e09475c-5339-4cf1-9536-842db15c2410</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@scope = 'row']//*[@href = '/admin/auth/user/']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[scope=&quot;row&quot;] [href=&quot;\/admin\/auth\/user\/&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>2ea4ee79-19e6-42a1-a28f-20444d24466d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/admin/auth/user/</value>
+      <webElementGuid>8c3f7fc9-3360-496d-b328-b7bd9dd77422</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Users</value>
+      <webElementGuid>0f5e14ee-6a99-4102-9bec-5e5e6c678700</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-56ee2030d3a750a7ebe25860a54119da</value>
+      <webElementGuid>9fc4bf09-4e6b-4394-beb8-bcf06fb391ee</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@scope = 'row']//*[@href = '/admin/auth/user/']</value>
+      <webElementGuid>c5405747-3773-4c79-b66e-79e96dd6a42a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@scope = 'row']//*[@href = '/admin/auth/user/']</value>
+      <webElementGuid>9a3b2bb2-23ed-4943-9b49-94e95fd30d68</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/admin/auth/user/' and (text() = 'Users' or . = 'Users')]</value>
+      <webElementGuid>ebbd5dd3-fae0-4e61-86cc-23d9459780b6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

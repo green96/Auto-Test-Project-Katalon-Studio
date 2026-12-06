@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description>Test Data_Tìm kiếm sản phẩm và mở chi tiết</description>
+   <name>Test Data_TC059-Tìm kiếm sản phẩm và mở chi tiết</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>d54a2eba-4db3-442c-946f-c014e43abc9e</dataFileGUID>
+   <dataSourceUrl>D:\File Hoc Tap\Kiểm thử phần mềm_Thầy Nguyễn Bá Duy\Giua Ky\Bai tap nhom\Bai tap nhom\Katalon_TestData\Test Data_TC059_Tìm kiếm sản phẩm và mở chi tiết.xlsx</dataSourceUrl>
+   <driver>ExcelFile</driver>
+   <isInternalPath>true</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName>Sheet1</sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

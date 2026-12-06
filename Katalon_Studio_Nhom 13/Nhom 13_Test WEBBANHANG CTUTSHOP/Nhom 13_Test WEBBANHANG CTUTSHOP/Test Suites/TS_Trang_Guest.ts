@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description>TS_Tìm kiếm sản phẩm và mở chi tiết</description>
+   <name>TS_Trang_Guest</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>ccccbfc5-df12-4d29-8735-8512a07b41d4</testSuiteGuid>
+   <testCaseLink>
+      <guid>1bc67994-eda9-4011-9472-b7b56beae671</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC001</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>4a2bec86-9c12-4cb6-b853-4a1514590b02</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data_TC001</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>4a2bec86-9c12-4cb6-b853-4a1514590b02</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>ExpectedDefaultResult</value>
+         <variableId>3d9a54d5-140d-4b27-9d20-545522a1d668</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>5a8d1200-d39b-4b32-8e34-aa6d5cec10c4</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC002</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>f5a1f9a7-b3ab-4c8c-b8d1-2b2484094705</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC003</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>dedd6aa3-78f3-46d4-b819-2a8ece14c156</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data_TC003</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>dedd6aa3-78f3-46d4-b819-2a8ece14c156</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>SearchText</value>
+         <variableId>087cb8be-7ae9-40c1-a499-8e4780c8ed03</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>dedd6aa3-78f3-46d4-b819-2a8ece14c156</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>ExpectedSearchResults</value>
+         <variableId>0541cbbc-cf72-4706-8a1f-ac656fdf70fc</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>f0614bde-76b1-4d10-b6b8-a38e24d7369f</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC004</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>e2152137-5751-4909-8c38-295769ef8121</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data_TC004</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>e2152137-5751-4909-8c38-295769ef8121</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>ExpectedDefaultResult</value>
+         <variableId>c5944255-2d08-4045-8705-be6ebae93e8c</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>89fcc1e8-ddb7-4730-b634-f36bb200765a</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC005</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>cb87d46b-df1a-4c98-9db4-c2b36a2b437a</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data_TC005</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>cb87d46b-df1a-4c98-9db4-c2b36a2b437a</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>ExpectedDefaultResult</value>
+         <variableId>e351f722-1ff2-4261-8ab6-699b21c53b9e</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>bd83469d-7d14-498b-aaeb-0e45b157e53f</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC006</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>3de89eaa-75d6-4954-ae10-49f6f4500895</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data_TC006</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>3de89eaa-75d6-4954-ae10-49f6f4500895</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>ExpectedItemTitle</value>
+         <variableId>fef988f2-0408-4e56-8c5f-b1dd99e29e44</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>1e02ccc4-db92-42fc-887c-c9f9b81d10b4</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC007</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>f401af02-df92-49ab-8176-19b511df31bb</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC008</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>721f42d9-2fd6-42f0-9a95-852d8fede378</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data_TC008</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>721f42d9-2fd6-42f0-9a95-852d8fede378</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>GioiThieuExpected</value>
+         <variableId>b7a71de8-4c65-4059-b7d4-375e18acd7a8</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>11bbacb5-cc51-47da-9ed7-743a8b778f99</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC009</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>27e43cf0-697b-4b83-882d-91611fe6b825</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data_TC009</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>27e43cf0-697b-4b83-882d-91611fe6b825</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>ExpectedResult</value>
+         <variableId>c4573716-c8c9-429c-81df-314c81ab3e2a</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>19c98ad9-ecfb-4fb6-98b5-5557f48b37d8</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC010</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>f48fb86c-5a9f-4f7b-82fc-372afae348ee</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data_TC010</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>f48fb86c-5a9f-4f7b-82fc-372afae348ee</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>ExpectedDefaultResult</value>
+         <variableId>a5030be4-e078-4ae9-964c-b08db9e0d112</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>2f09f7fb-484e-430e-ac6f-e5fa18e55850</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC011</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>584d0534-1ab8-42d7-900f-d7c198ceb6ef</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data_TC011</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>584d0534-1ab8-42d7-900f-d7c198ceb6ef</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>ExpectedDefaultResult</value>
+         <variableId>1f80af63-58de-42e6-82f9-281d4b822721</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>29ba1900-4af1-43a1-99a1-235346bd3274</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC059</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>997313e9-80b7-49ae-a85d-d700f6d90e95</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data_TC059-Tìm kiếm sản phẩm và mở chi tiết</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>997313e9-80b7-49ae-a85d-d700f6d90e95</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>SearchText</value>
+         <variableId>033efd16-d9e2-44ec-bfa6-be1711df69ca</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>997313e9-80b7-49ae-a85d-d700f6d90e95</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>ExpectedSearchResults</value>
+         <variableId>92f8101b-d9e0-48a0-8c72-ed7472fa55b2</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

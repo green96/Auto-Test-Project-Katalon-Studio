@@ -1,0 +1,51 @@
+{% extends 'app/base.html' %}
+{% load static %}
+{% load humanize %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    {% block register %}
+    {% for product in products %}
+    <div class="container mt-5 mb-5">
+        <div class="row d-flex justify-content-center">
+            <div class="col-md-10">
+                <div class="card">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="images p-3">
+                                <div class="text-center p-4"> <img id="main-image" src="{{ product.ImageURL}}"
+                                                                   width="520" />
+                                </div>
+                                </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="product p-4">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="d-flex align-items-center"> <i class="fa fa-long-arrow-left"></i>
+                                        <span class="ml-1">&nbsp;
+                                            &nbsp;<a href="{%url 'home'%}" style="font-size:25px;">Quay lại</a></span>
+                                    </div>
+                                </div>
+                                <div class="mt-4 mb-3"> <span class="text-uppercase text-muted brand">Thông tin
+                                    chi tiết sản phẩm</span>
+                                    <h5 class="text-uppercase">Tên sản phẩm:
+                                        <font color="red"> {{ product.name}} </font> </h5>
+                                    <div class="price d-flex flex-row align-items-center"> <span class="act-price">
+                                        <b> Giá tiền: {{product.price | floatformat:0|intcomma}} đồng </b></span>
+                                    </div>
+                                </div>
+                                <p class="about">Giới thiệu: <br/> {{ product.detail}}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+    {% endblock register %}
+</body>
+</html>

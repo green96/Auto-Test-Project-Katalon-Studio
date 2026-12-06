@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tìm kiếm với ô trống</description>
+   <name>TC005</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>35d9df04-fe14-4792-aad4-b9b25bdeab6b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e351f722-1ff2-4261-8ab6-699b21c53b9e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>e351f722-1ff2-4261-8ab6-699b21c53b9e</id>
+      <masked>false</masked>
+      <name>ExpectedDefaultResult</name>
+   </variable>
+</TestCaseEntity>

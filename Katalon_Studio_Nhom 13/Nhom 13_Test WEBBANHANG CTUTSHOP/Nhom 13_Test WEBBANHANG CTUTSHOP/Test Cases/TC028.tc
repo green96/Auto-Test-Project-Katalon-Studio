@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Thêm sản phẩm khi thiếu trường bắt buộc</description>
+   <name>TC028</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1e5ed9f8-0dc2-42b0-b112-d962f0082156</testCaseGuid>
+</TestCaseEntity>

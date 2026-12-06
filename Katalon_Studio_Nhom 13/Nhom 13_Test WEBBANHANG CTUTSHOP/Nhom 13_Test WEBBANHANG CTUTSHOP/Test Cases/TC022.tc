@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Hủy thao tác xóa Category</description>
+   <name>TC022</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8acd1c22-f95d-44da-a0e3-d4965ac8df85</testCaseGuid>
+</TestCaseEntity>

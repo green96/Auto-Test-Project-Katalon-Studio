@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Thêm Category khi thiếu trường bắt buộc</description>
+   <name>TC018</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8bd15362-c57b-48e1-b635-f60b01698a01</testCaseGuid>
+</TestCaseEntity>

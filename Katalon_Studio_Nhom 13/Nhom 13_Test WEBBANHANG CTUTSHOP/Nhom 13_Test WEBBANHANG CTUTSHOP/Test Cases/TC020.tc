@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Sửa Category khi bỏ trống trường bắt buộc</description>
+   <name>TC020</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>373019aa-522c-485c-94d9-fa89904ed646</testCaseGuid>
+</TestCaseEntity>

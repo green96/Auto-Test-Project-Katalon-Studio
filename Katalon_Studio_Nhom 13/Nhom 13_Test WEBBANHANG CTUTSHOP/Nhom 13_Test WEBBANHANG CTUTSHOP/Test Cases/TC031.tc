@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Lưu sửa sản phẩm khi thiếu trường bắt buộc</description>
+   <name>TC031</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f63dc841-5fe3-4f56-b432-312701989552</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Hủy thao tác xóa người dùng</description>
+   <name>TC041</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cab66997-5375-4540-b0bf-ab3cf226a78b</testCaseGuid>
+</TestCaseEntity>

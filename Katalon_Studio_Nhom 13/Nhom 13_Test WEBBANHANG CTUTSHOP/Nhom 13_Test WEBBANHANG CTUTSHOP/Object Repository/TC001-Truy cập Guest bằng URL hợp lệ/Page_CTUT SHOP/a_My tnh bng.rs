@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_My tnh bng</name>
+   <tag></tag>
+   <elementGuidId>ba544c38-9a50-40e5-ba90-0bf38f6658ea</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '/category/?category=May-tin-bang']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\/category\/\?category\=May-tin-bang&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>b6766e4f-2f98-48dd-b74e-c333904030f2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dropdown-item</value>
+      <webElementGuid>dd3c5cc5-0a18-4262-b5b9-f3bc542c4603</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/category/?category=May-tin-bang</value>
+      <webElementGuid>d5a5dd2c-16ec-4ed1-8d9a-025249757e0d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Máy tính bảng</value>
+      <webElementGuid>c399022c-daa9-4cbd-bb19-c11ccd661f6d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e4a58a4fd6a3091b977c659e6c1387f2</value>
+      <webElementGuid>a2813dff-9427-4004-8e42-effb8d01031d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '/category/?category=May-tin-bang']</value>
+      <webElementGuid>ccee9fff-5c6c-4ad8-b735-948c176231f3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '/category/?category=May-tin-bang']</value>
+      <webElementGuid>ed247780-30d1-42ed-96a9-3d0f96074d76</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/category/?category=May-tin-bang' and (text() = 'Máy tính bảng' or . = 'Máy tính bảng')]</value>
+      <webElementGuid>80559812-53da-4172-a212-04871826a892</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

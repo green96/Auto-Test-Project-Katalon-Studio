@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tìm sản phẩm không tồn tại</description>
+   <name>TC004</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>92873f83-fe7b-45f1-ac74-509eee87f26c</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c5944255-2d08-4045-8705-be6ebae93e8c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>c5944255-2d08-4045-8705-be6ebae93e8c</id>
+      <masked>false</masked>
+      <name>ExpectedDefaultResult</name>
+   </variable>
+</TestCaseEntity>

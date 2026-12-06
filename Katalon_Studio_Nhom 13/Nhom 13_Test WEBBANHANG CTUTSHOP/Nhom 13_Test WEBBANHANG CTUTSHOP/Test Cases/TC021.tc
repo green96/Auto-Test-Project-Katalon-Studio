@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Xóa Category và xác nhận</description>
+   <name>TC021</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>948e531c-ccc1-4d2e-bb00-90b79f5d14dd</testCaseGuid>
+</TestCaseEntity>

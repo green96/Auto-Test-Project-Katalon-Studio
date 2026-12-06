@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Truy cập Guest bằng URL hợp lệ</description>
+   <name>TC001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d6c21c59-1d40-48b9-a22c-6026c78cfa6f</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3d9a54d5-140d-4b27-9d20-545522a1d668</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>3d9a54d5-140d-4b27-9d20-545522a1d668</id>
+      <masked>false</masked>
+      <name>ExpectedDefaultResult</name>
+   </variable>
+</TestCaseEntity>

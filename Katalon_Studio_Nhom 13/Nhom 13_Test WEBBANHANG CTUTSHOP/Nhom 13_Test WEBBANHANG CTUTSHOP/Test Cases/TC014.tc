@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Đăng nhập khi bỏ trống trường bắt buộc</description>
+   <name>TC014</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>215f8ddf-7f20-43d1-aa64-184b8b0c15ea</testCaseGuid>
+</TestCaseEntity>

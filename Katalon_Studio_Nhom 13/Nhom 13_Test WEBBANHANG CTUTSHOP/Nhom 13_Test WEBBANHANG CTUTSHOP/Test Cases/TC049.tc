@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Truy cập URL quản trị trực tiếp sau khi đăng xuất</description>
+   <name>TC049</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3013c7cc-3db5-497c-9bd1-6dd0752f7c9d</testCaseGuid>
+</TestCaseEntity>

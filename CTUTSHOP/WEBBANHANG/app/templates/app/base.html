@@ -1,0 +1,82 @@
+{% load static %}
+
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link href="{%static 'app/css/style.css' %}" rel="stylesheet"/>
+    <link href="{%static 'app/css/all.min.css' %}" rel="stylesheet"/>
+    <link href="{%static 'app/css/owl.carousel.min.css' %}" rel="stylesheet"/>
+    <link href="{%static 'app/css/main.css' %}" rel="stylesheet"/>
+    <!-- js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js" integrity="sha512-3gJwYpMe3QewGELv8k/BX9vcqhryRdzRMxVfq6ngyWXwo03GFEzjsUm8Q7RZcHPHksttq7/GFoxjCVUjkjvPdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.min.js" integrity="sha384-Rx+T1VzGupg4BHQYs2gCW9It+akI2MM/mndMCy36UVfodzcJcF0GGLxZIzObiEfa" crossorigin="anonymous"></script>
+
+    <script src="{%static 'app/js/all.min.js' %}" > </script>
+    <script src="{%static 'app/js/myscript.js' %}" > </script>
+    <script src="{%static 'app/js/owl.carousel.min.js' %}" > </script>
+
+    <title>CTUT SHOP</title>
+</head>
+<!-- header -->
+    <body>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+        </a>
+          <img src="{%static 'app/images/logo.png' %}" width="50" height="50"/>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="{% url 'home' %}">Trang chủ</a>
+            </li>
+
+             <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+               Sản phẩm
+              </a>
+              <ul class="dropdown-menu">
+                {% for i in categories %}
+                <li><a class="dropdown-item" href="{% url 'category' %}?category={{i.slug}}">{{i.name}}</a></li>
+                  {% endfor %}
+              </ul>
+            </li>
+
+            </li>
+               <li class="nav-item">
+              <a class="nav-link" href="{% url 'about' %}">Giới thiệu Shop</a>
+            </li>
+          </ul>
+           <form class="d-flex" role="search" method="post" action="{% url 'search' %}">
+              {% csrf_token %}
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" name="searched">
+            <button class="btn btn-outline-success" type="submit" style="width=200px, ">Tìm</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- main boby -->
+
+    {% block banner-slider %}
+
+    {% endblock banner-slider %}
+
+    {% block main-content %}
+
+    {% endblock main-content %}
+
+    {% block register %}
+
+    {% endblock register %}
+    <!-- footer -->
+    <footer class="container--fluid bg-success text-center fixed-bottom p-2 mt-5">
+       Bản quyền thuộc CTUT (Năm 2023)
+    </footer>
+</body>
+</html>

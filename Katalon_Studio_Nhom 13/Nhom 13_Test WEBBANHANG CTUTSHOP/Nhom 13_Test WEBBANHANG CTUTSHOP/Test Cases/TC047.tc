@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Thêm User với username đã tồn tại</description>
+   <name>TC047</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e4affda2-65eb-475c-ad6f-2bdbe625844a</testCaseGuid>
+</TestCaseEntity>

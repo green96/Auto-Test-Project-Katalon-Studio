@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC016</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f9a91ba4-12ec-40c5-95ca-7b3ba4f5ebfd</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>48423217-f063-4e5d-8809-dff5164ff561</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>48423217-f063-4e5d-8809-dff5164ff561</id>
+      <masked>false</masked>
+      <name>ExpectedDefaultResult</name>
+   </variable>
+</TestCaseEntity>

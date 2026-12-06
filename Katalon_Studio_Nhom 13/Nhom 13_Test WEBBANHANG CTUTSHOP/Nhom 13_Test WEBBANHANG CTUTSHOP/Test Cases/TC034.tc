@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Đăng xuất tài khoản đang đăng nhập</description>
+   <name>TC034</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2b766a4e-d1e4-42c0-b4ba-a2074fe193a2</testCaseGuid>
+</TestCaseEntity>

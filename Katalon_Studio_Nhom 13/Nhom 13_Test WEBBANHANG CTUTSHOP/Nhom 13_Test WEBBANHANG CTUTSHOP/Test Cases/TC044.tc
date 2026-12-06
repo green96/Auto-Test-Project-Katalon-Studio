@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Thêm Category trùng tên đã tồn tại</description>
+   <name>TC044</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>32e2128e-b908-4124-9f5e-2e69837ec215</testCaseGuid>
+</TestCaseEntity>

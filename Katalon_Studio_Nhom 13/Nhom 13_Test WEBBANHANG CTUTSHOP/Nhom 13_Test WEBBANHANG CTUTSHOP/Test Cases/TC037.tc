@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Thêm người dùng với username sai định dạng</description>
+   <name>TC037</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>33e0157e-9368-4965-a5ab-badfd0afe463</testCaseGuid>
+</TestCaseEntity>

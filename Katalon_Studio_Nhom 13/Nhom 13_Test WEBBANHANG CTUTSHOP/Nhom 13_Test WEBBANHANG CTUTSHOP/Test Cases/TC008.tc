@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC008</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>deb0e845-6337-4174-9e91-9042fac401a5</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b7a71de8-4c65-4059-b7d4-375e18acd7a8</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>b7a71de8-4c65-4059-b7d4-375e18acd7a8</id>
+      <masked>false</masked>
+      <name>GioiThieuExpected</name>
+   </variable>
+</TestCaseEntity>

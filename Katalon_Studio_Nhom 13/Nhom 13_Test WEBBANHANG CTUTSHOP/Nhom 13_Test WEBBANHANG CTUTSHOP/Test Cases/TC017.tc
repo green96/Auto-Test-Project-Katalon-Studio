@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Thêm Category với dữ liệu hợp lệ</description>
+   <name>TC017</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fd1d5736-cb60-4ad3-943e-259bb2a2ad78</testCaseGuid>
+</TestCaseEntity>
